@@ -1,0 +1,42 @@
+title = "Slide"
+description = "Stereo delay inspired by slide rules"
+authors = ["Charlie Culbert"]
+license = "MIT"
+
+[upstream]
+repository = "https://github.com/charCulbert/slide"
+commit = "16749e1c279e51713125e5b463aaa2ff18953809"
+changes = "Built for WebAssembly with circuit-forge's toolchain. The page takes its fonts from the bundle instead of Google's server."
+
+[[component]]
+name = "char-clap-template"
+license = "MIT"
+url = "https://github.com/charCulbert/char-clap-template"
+revision = "f477c4af9c8d41d80454d08f3e73bb347020d4e3"
+paths = ["wclap/char-clap-template"]
+notice = ["wclap/char-clap-template/LICENSE"]
+
+[[component]]
+name = "compost"
+license = "MIT"
+url = "https://github.com/charCulbert/compost"
+paths = ["resources/page/compost"]
+notice = ["resources/page/compost/LICENSE"]
+
+[[component]]
+name = "Barlow Semi Condensed"
+kind = "font"
+license = "OFL-1.1"
+url = "https://github.com/jpt/barlow"
+revision = "dc2940e2e04ef4ec96c07e23e0f02aefbddd343b"
+paths = ["resources/page/fonts/BarlowSemiCondensed-Medium.woff2"]
+notice = ["resources/page/fonts/OFL-BarlowSemiCondensed.txt"]
+
+[[component]]
+name = "IBM Plex Mono"
+kind = "font"
+license = "OFL-1.1"
+url = "https://github.com/IBM/plex"
+revision = "8b06138d4db20ddf4436d25717e9e6fe0be7ed7f"
+paths = ["resources/page/fonts/IBMPlexMono-Regular.woff2", "resources/page/fonts/IBMPlexMono-Medium.woff2"]
+notice = ["resources/page/fonts/OFL-IBMPlexMono.txt"]

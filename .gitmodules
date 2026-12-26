@@ -1,3 +1,6 @@
 [submodule "libs/chardsp"]
 	path = libs/chardsp
 	url = https://github.com/charCulbert/chardsp.git
+[submodule "wclap/char-clap-template"]
+	path = wclap/char-clap-template
+	url = https://github.com/charCulbert/char-clap-template.git
